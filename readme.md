@@ -1,4 +1,5 @@
-# Práctico
+# Examen práctico Certificado de Profesionalidad Europeo de Nivel 3 Desarrollo con aplicaciones de tecnología web.
+
 Antes de empezar: DESACTIVA COPILOT en VSCode. No puedes utilizarlo en este examen.
 
 # Primera parte (8 puntos)
@@ -14,6 +15,7 @@ stock (number)
 is_active (boolean)
 created_at (datetime)
 updated_at (datetime)
+
 La API debe tener los siguientes endpoints:
 
 GET /products: Debe devolver la lista de productos.
@@ -38,6 +40,7 @@ Estructura del código: 2 puntos.
 Documentación exhaustiva del código: 2 puntos.
 Pruebas en Postman: 1 punto.
 
+---------------------------------------------------------------------------------------------------------------
 
 # Segunda parte (2 puntos)
 
@@ -49,7 +52,6 @@ Utiliza un patrón de diseño MVC para la estructura del proyecto.
 Añade una capa de servicios que se encargue de la lógica de negocio.
 Añade una capa de repositorios que se encargue de la persistencia en una base de datos.
 Después de añadir la arquitectura en capas, añade una base de datos SQLite a la API. Utiliza PRISMA para la conexión con la base de datos. Puedes utilizar Zod para la validación de los datos.
-
 
 Criterios de evaluación (2: 2 puntos)
 Estructura del código: 1 punto.
